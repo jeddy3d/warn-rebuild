@@ -8,6 +8,14 @@
   "effective_date": "2027-01-01"
  },
  {
+  "state": "NE",
+  "error": "KeyError('10/29/26')",
+  "company": "Endeavors",
+  "jobs": 4,
+  "notice_date": "2026-10-29",
+  "effective_date": "None"
+ },
+ {
   "state": "NJ",
   "error": "KeyError('2/14/27 - 2/28/27')",
   "company": "Barclays Services Corporation",
@@ -46,6 +54,22 @@
   "jobs": 215,
   "notice_date": "None",
   "effective_date": "2027-02-17"
+ },
+ {
+  "state": "RI",
+  "error": "KeyError('3 RI-Based Employees')",
+  "company": "Endeavors",
+  "jobs": 3,
+  "notice_date": "2026-10-29",
+  "effective_date": "2026-12-31"
+ },
+ {
+  "state": "RI",
+  "error": "KeyError('Up to 587 - Relocation offered')",
+  "company": "Hasbro, Inc.",
+  "jobs": null,
+  "notice_date": "2026-10-08",
+  "effective_date": "2026-12-24"
  },
  {
   "state": "WI",
