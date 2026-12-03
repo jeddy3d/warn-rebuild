@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-03T20:18:14.898261+00:00",
+ "built_at": "2026-12-03T22:19:19.641745+00:00",
  "transformer_version": "1.3.423",
- "row_count": 90462,
- "previous_row_count": 90441,
- "added": 21,
+ "row_count": 90463,
+ "previous_row_count": 90462,
+ "added": 1,
  "rescued": 28,
- "sha256": "00c7a572d935a3c55ff4d809a8a113648460a39862b6f30e3c32282401743661",
+ "sha256": "ead39ebfabd5cf964349a6d0ef40f170e5c8b77370a0113be5582642c7a0c236",
  "states": {
   "AK": {
    "export_commit": "3cbd754fc7ab6c4dc8adf5c47361cd177baada0c",

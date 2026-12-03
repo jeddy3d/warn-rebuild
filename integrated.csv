@@ -1,4 +1,5 @@
 hash_id,first_inserted_date,notice_date,effective_date,postal_code,company,location,jobs,is_closure,is_temporary,is_superseded,is_amendment,likely_ancestor,estimated_amendments,last_updated_date
+404c4d8fae6a8dc8f1d24eae7d25307123d0d9a8dff18b97ac36bcc2,2026-07-03 20:10:43.705998+00:00,2026-11-30,2027-02-01,CA,Federal Express Corporation,3070 Skyway Dr  Santa Maria CA 93455,36,True,,False,True,53a67554f02bdc063236dc2dae4a668a0151c23541b5155714d99bf1,2,2026-12-03 22:19:18.344969+00:00
 07d1fea269021006887e02c5df438d54e11da8d392a95e6990b0a0b9,2026-12-03 20:18:13.987744+00:00,2027-01-31,2027-01-31,WA,SSP America,Seattle,70,False,True,False,False,,0,2026-12-03 20:18:13.987744+00:00
 68c579bccfedd4df1b7d6524a7f94f4f01f76930d5de7e18761f6663,2026-12-03 20:18:13.987744+00:00,2026-12-02,2027-01-29,CA,Roseville Facial Plastic Surgery,5 Medical Plaza Drive #100  Roseville CA 95661,4,True,,False,False,,0,2026-12-03 20:18:13.987744+00:00
 29b6c45cc0a9f01c740d29e99def03fc16eb95dc20f87443c1aa9a53,2026-12-03 20:18:13.987744+00:00,2026-12-02,2027-01-31,CA,"Chapala Berry Farms, Inc.",854 Freedom Blvd.  Watsonville CA 95076,228,True,,False,False,,0,2026-12-03 20:18:13.987744+00:00
