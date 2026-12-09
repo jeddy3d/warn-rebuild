@@ -1,5 +1,13 @@
 [
  {
+  "state": "CT",
+  "error": "KeyError('1-22-27')",
+  "company": "IDEX Health and Science LLC",
+  "jobs": 7,
+  "notice_date": "2026-12-07",
+  "effective_date": "2027-01-22"
+ },
+ {
   "state": "MD",
   "error": "KeyError('02/01/2027 - 06/01/2027')",
   "company": "Enterprise Community Partners, Inc.",
@@ -78,6 +86,14 @@
   "jobs": 207,
   "notice_date": "None",
   "effective_date": "2027-03-19"
+ },
+ {
+  "state": "PA",
+  "error": "KeyError('2/5/2027 - 3/31/2027')",
+  "company": "Almo Corporation",
+  "jobs": 73,
+  "notice_date": "None",
+  "effective_date": "2027-02-05"
  },
  {
   "state": "RI",
