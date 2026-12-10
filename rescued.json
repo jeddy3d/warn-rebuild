@@ -8,6 +8,14 @@
   "effective_date": "2027-01-22"
  },
  {
+  "state": "ID",
+  "error": "KeyError('120 (31 in ID)')",
+  "company": "Silgan Unicep Packaging LLC",
+  "jobs": 120,
+  "notice_date": "2026-12-08",
+  "effective_date": "2027-02-06"
+ },
+ {
   "state": "MD",
   "error": "KeyError('02/01/2027 - 06/01/2027')",
   "company": "Enterprise Community Partners, Inc.",
@@ -114,10 +122,18 @@
  {
   "state": "TN",
   "error": "KeyError('Conditional')",
-  "company": "Genera Energy INC",
+  "company": "Genera Energy Inc.",
   "jobs": 177,
   "notice_date": "2026-12-01",
   "effective_date": "None"
+ },
+ {
+  "state": "TN",
+  "error": "KeyError('12-8-2026, 12-22-2026')",
+  "company": "Genera Energy Inc. and Vonore Fiber Products LLC",
+  "jobs": 177,
+  "notice_date": "2026-12-08",
+  "effective_date": "2026-12-08"
  },
  {
   "state": "WI",
