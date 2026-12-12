@@ -16,6 +16,14 @@
   "effective_date": "2027-02-06"
  },
  {
+  "state": "MA",
+  "error": "KeyError('2/6/2027, 3/31/2027, 6/30/2027')",
+  "company": "Merlin Labs, Inc.",
+  "jobs": 87,
+  "notice_date": "2026-12-09",
+  "effective_date": "2027-02-06"
+ },
+ {
   "state": "MD",
   "error": "KeyError('02/01/2027 - 06/01/2027')",
   "company": "Enterprise Community Partners, Inc.",
@@ -126,6 +134,14 @@
   "jobs": null,
   "notice_date": "2026-10-08",
   "effective_date": "2026-12-24"
+ },
+ {
+  "state": "SC",
+  "error": "KeyError('02/09/2027 - 02/23/2027')",
+  "company": "Dillard's",
+  "jobs": 49,
+  "notice_date": "2027-02-09",
+  "effective_date": "None"
  },
  {
   "state": "TN",
