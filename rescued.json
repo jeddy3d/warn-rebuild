@@ -17,6 +17,14 @@
  },
  {
   "state": "MA",
+  "error": "KeyError('02/12/2026 and during the subsequent  90- day period')",
+  "company": "Commowealth Equity Services, LLC (Commonwealth)",
+  "jobs": 297,
+  "notice_date": "2026-12-11",
+  "effective_date": "2026-02-12"
+ },
+ {
+  "state": "MA",
   "error": "KeyError('2/6/2027, 3/31/2027, 6/30/2027')",
   "company": "Merlin Labs, Inc.",
   "jobs": 87,
@@ -38,14 +46,6 @@
   "jobs": 20,
   "notice_date": "2026-11-02",
   "effective_date": "2027-01-01"
- },
- {
-  "state": "NE",
-  "error": "KeyError('10/29/26')",
-  "company": "Endeavors",
-  "jobs": 4,
-  "notice_date": "2026-10-29",
-  "effective_date": "None"
  },
  {
   "state": "NJ",
