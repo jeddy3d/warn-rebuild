@@ -1,4 +1,8 @@
 hash_id,first_inserted_date,notice_date,effective_date,postal_code,company,location,jobs,is_closure,is_temporary,is_superseded,is_amendment,likely_ancestor,estimated_amendments,last_updated_date
+032f7f479060c25e4dea271de6a6a996331d5c7859af8d02eff88cb0,2026-12-17 01:00:45.576387+00:00,2026-12-15,,IL,SCIS Air Security Corp. (at O'Hare Airport),"4347 United Pkwy  Schiller Park, IL 60176",49,,,False,False,,0,2026-12-17 01:00:45.576387+00:00
+1ee459513ba071a1c047da9694e3b4b87f7cd2985f20ac38f834e68c,2026-12-17 01:00:45.576387+00:00,2026-12-15,2027-02-13,VA,Wellmore Energy Company LLC,Buchanan County VA,23,True,,False,False,,0,2026-12-17 01:00:45.576387+00:00
+dbf1aa7c0c0521880d8f7c3117ca3032d465e716c1ef9af1c79c6df4,2026-12-17 01:00:45.576387+00:00,2026-11-30,2027-03-05,NY,San Vincente de Paul Skilled Nursing and Rehabilitation Center,Bronx,64,True,False,False,False,,0,2026-12-17 01:00:45.576387+00:00
+d86c506489e2e8722d7f4e3281cbc543baeda06c59970397f6cc38c6,2026-11-10 19:58:40.398239+00:00,2026-11-09,2027-12-17,TN,Tsubaki Nakashima,Johnson County,73,,,False,True,8af65ea563bd3035922621dfdae1f06145b0462e99bc4dae04bf65ca,1,2026-12-17 01:00:45.576387+00:00
 624b35ef22ea9d2af3d908a8237fd0fa0a9b462728a6854b23e48af7,2026-12-16 07:09:13.390703+00:00,2026-12-14,2027-01-29,CA,"Avidity Biosciences, Inc.",3020 Callan Road  San Diego CA 92121,1,,,False,False,,0,2026-12-16 07:09:13.390703+00:00
 b249f41b52f9894b6b969e0558c8c16d0de91311f91234f4385abb4e,2026-12-16 07:09:13.390703+00:00,2026-12-11,2026-12-08,TX,"AHS Sherman Medical
 Center",Sherman,473,,,False,False,,0,2026-12-16 07:09:13.390703+00:00
@@ -528,7 +532,7 @@ bd6cd0315e64227fb949a2d1e5f40902113397e5895d9c68b37526f2,2026-11-10 19:58:40.398
 f5335980d0e48574d0a0dc8b05e38ff88b335c8fd82d4cd47997786f,2026-11-10 19:58:40.398239+00:00,2026-11-09,2027-01-15,MO,"Conagra Brands, Inc.",Macon,442,True,,False,False,,0,2026-11-10 19:58:40.398239+00:00
 1cddaa3c552acb2a7ef14b9279dd8b40ca943d118eb85790f3eefd10,2026-11-10 19:58:40.398239+00:00,2026-11-09,,OH,CEVA Supply Chain,Lockbourne/Franklin,120,,,False,False,,0,2026-11-10 19:58:40.398239+00:00
 7e00faa00fa2bb7831f3c2a1e2fdb289dd0d7bb698c709ffa35d9959,2026-11-10 19:58:40.398239+00:00,2026-11-09,,OK,"Dayton Parts, LLC dba Dorman Products",Durant,,,,False,False,,0,2026-11-10 19:58:40.398239+00:00
-8af65ea563bd3035922621dfdae1f06145b0462e99bc4dae04bf65ca,2026-11-10 19:58:40.398239+00:00,2026-11-09,2026-12-17,TN,Tsubaki Nakashima,Johnson County,73,,,False,False,,0,2026-11-10 19:58:40.398239+00:00
+8af65ea563bd3035922621dfdae1f06145b0462e99bc4dae04bf65ca,2026-11-10 19:58:40.398239+00:00,2026-11-09,2026-12-17,TN,Tsubaki Nakashima,Johnson County,73,,,True,False,,0,2026-11-10 19:58:40.398239+00:00
 2846200738ea5210e92c89fc1d0d61c54540725fa78dcfa2f2f0db22,2026-11-10 19:58:40.398239+00:00,2026-11-06,2027-01-12,CA,Blue Shield of CA - Oakland,601 12th Street  Oakland CA 94607,13,,,False,False,,0,2026-11-10 19:58:40.398239+00:00
 47c55dfd6df14a16b5b98f1f5adc592f283891259643160c35015fe6,2026-11-10 19:58:40.398239+00:00,2026-11-06,2027-01-12,CA,"Blue Shield of California - El Dorado Hills, Building C","4203 Town Center Blvd., Building C  El Dorado Hills CA 95762",3,,,False,False,,0,2026-11-10 19:58:40.398239+00:00
 8d76305337cc38a9415a75d3af0471b51a0c24e34213f9fc62164fca,2026-11-10 19:58:40.398239+00:00,2026-11-06,2027-01-12,CA,"Blue Shield of CA - El Dorado Hills, Building B","4205 Town Center Blvd., Building B  El Dorado Hillsa CA 95762",7,,,False,False,,0,2026-11-10 19:58:40.398239+00:00
