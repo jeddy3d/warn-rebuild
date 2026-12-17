@@ -1,5 +1,21 @@
 [
  {
+  "state": "CA",
+  "error": "KeyError('12/14/2001')",
+  "company": "GoPro, Inc.",
+  "jobs": 6,
+  "notice_date": "2001-12-14",
+  "effective_date": "2027-02-12"
+ },
+ {
+  "state": "CA",
+  "error": "KeyError('12/14/2001')",
+  "company": "GoPro, Inc.",
+  "jobs": 19,
+  "notice_date": "2001-12-14",
+  "effective_date": "2027-02-12"
+ },
+ {
   "state": "CT",
   "error": "KeyError('1-22-27')",
   "company": "IDEX Health and Science LLC",
@@ -104,6 +120,14 @@
   "effective_date": "2027-03-19"
  },
  {
+  "state": "NJ",
+  "error": "KeyError('3/19/27 - 4/2/27')",
+  "company": "High Grade Beverage",
+  "jobs": 303,
+  "notice_date": "None",
+  "effective_date": "2027-03-19"
+ },
+ {
   "state": "PA",
   "error": "KeyError('2/5/2027 - 3/31/2027')",
   "company": "Almo Corporation",
@@ -126,6 +150,14 @@
   "jobs": 25,
   "notice_date": "None",
   "effective_date": "2027-02-06"
+ },
+ {
+  "state": "PA",
+  "error": "KeyError('107 Nationwide (55 Pennsylvania Residents)')",
+  "company": "Paxon NA, Inc.",
+  "jobs": 107,
+  "notice_date": "None",
+  "effective_date": "2027-02-14"
  },
  {
   "state": "RI",
@@ -166,6 +198,22 @@
   "jobs": 177,
   "notice_date": "2026-12-08",
   "effective_date": "2026-12-08"
+ },
+ {
+  "state": "WI",
+  "error": "KeyError('196 (0)')",
+  "company": "Wantable, Inc.",
+  "jobs": 196,
+  "notice_date": "2026-12-11",
+  "effective_date": "2027-02-09"
+ },
+ {
+  "state": "WI",
+  "error": "KeyError('196 (0)')",
+  "company": "Wantable, Inc.",
+  "jobs": 196,
+  "notice_date": "2026-12-16",
+  "effective_date": "2027-02-09"
  },
  {
   "state": "WI",
@@ -238,6 +286,22 @@
   "jobs": 126,
   "notice_date": "2026-04-29",
   "effective_date": "2026-06-30"
+ },
+ {
+  "state": "WI",
+  "error": "KeyError('196 (0)')",
+  "company": "Wantable, Inc.",
+  "jobs": 196,
+  "notice_date": "2026-12-11",
+  "effective_date": "2027-02-09"
+ },
+ {
+  "state": "WI",
+  "error": "KeyError('196 (0)')",
+  "company": "Wantable, Inc.",
+  "jobs": 196,
+  "notice_date": "2026-12-16",
+  "effective_date": "2027-02-09"
  },
  {
   "state": "WI",
