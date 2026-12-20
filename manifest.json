@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-20T02:22:34.748831+00:00",
+ "built_at": "2026-12-20T18:46:33.221540+00:00",
  "transformer_version": "1.3.423",
- "row_count": 90626,
+ "row_count": 90629,
  "previous_row_count": 90626,
- "added": 0,
+ "added": 3,
  "rescued": 48,
- "sha256": "d2730072ea097b8725944127e555fab992ecb6530e7b5981c6477de2bb0cd06c",
+ "sha256": "5861909e56d0623ff36fec75d0c7b629278ff739c094461976866528b337b26c",
  "states": {
   "AK": {
    "export_commit": "3cbd754fc7ab6c4dc8adf5c47361cd177baada0c",
@@ -22,10 +22,10 @@
    "rescued": 0
   },
   "AZ": {
-   "export_commit": "a519a43c2ad3a2d649b96deffe4d96f0d7bdb91b",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/a519a43c2ad3a2d649b96deffe4d96f0d7bdb91b/data/warn-scraper/exports/az.csv",
+   "export_commit": "d04088d9ce8b2ded8c4dcab1176204d99c0a1739",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/d04088d9ce8b2ded8c4dcab1176204d99c0a1739/data/warn-scraper/exports/az.csv",
    "used": "current",
-   "rows": 683,
+   "rows": 658,
    "rescued": 0
   },
   "CA": {
@@ -36,8 +36,8 @@
    "rescued": 2
   },
   "CO": {
-   "export_commit": "8358355f7bbb98ab4c4224d26552153788fede26",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/8358355f7bbb98ab4c4224d26552153788fede26/data/warn-scraper/exports/co.csv",
+   "export_commit": "b6d1dfb7038097079ddbe87c74321ccc14bf4017",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/b6d1dfb7038097079ddbe87c74321ccc14bf4017/data/warn-scraper/exports/co.csv",
    "used": "current",
    "rows": 881,
    "rescued": 0
@@ -50,15 +50,15 @@
    "rescued": 1
   },
   "DC": {
-   "export_commit": "1f88da73b046dc17e41a4ae9adda486c09a38d16",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/1f88da73b046dc17e41a4ae9adda486c09a38d16/data/warn-scraper/exports/dc.csv",
+   "export_commit": "c261fb09d7ee3665f5e0538e481331e0f69fe147",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/c261fb09d7ee3665f5e0538e481331e0f69fe147/data/warn-scraper/exports/dc.csv",
    "used": "current",
    "rows": 150,
    "rescued": 0
   },
   "DE": {
-   "export_commit": "f1ff8546ba40ed486a9fd10fb9e9bad02b7c4672",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/f1ff8546ba40ed486a9fd10fb9e9bad02b7c4672/data/warn-scraper/exports/de.csv",
+   "export_commit": "b3f9399179f57088ce0e76aaf49007f0f12202ff",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/b3f9399179f57088ce0e76aaf49007f0f12202ff/data/warn-scraper/exports/de.csv",
    "used": "current",
    "rows": 111,
    "rescued": 0
@@ -85,8 +85,8 @@
    "rescued": 0
   },
   "IA": {
-   "export_commit": "e7cf542d39f733523941294a8579a922bef051a2",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/e7cf542d39f733523941294a8579a922bef051a2/data/warn-scraper/exports/ia.csv",
+   "export_commit": "30f83aa05c1cd27fd464382597da1737d7da08b3",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/30f83aa05c1cd27fd464382597da1737d7da08b3/data/warn-scraper/exports/ia.csv",
    "used": "current",
    "rows": 450,
    "rescued": 0
@@ -99,10 +99,10 @@
    "rescued": 1
   },
   "IL": {
-   "export_commit": "629ae88cd340d7364af5467bef63b6dbe1a46d6e",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/629ae88cd340d7364af5467bef63b6dbe1a46d6e/data/warn-scraper/exports/il.csv",
+   "export_commit": "415d6a75d6ce9f046dad5017d2d168680fb6cad1",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/415d6a75d6ce9f046dad5017d2d168680fb6cad1/data/warn-scraper/exports/il.csv",
    "used": "current",
-   "rows": 4910,
+   "rows": 4911,
    "rescued": 0
   },
   "IN": {
@@ -113,8 +113,8 @@
    "rescued": 0
   },
   "KS": {
-   "export_commit": "d9360f5f48bdb9ddc4cb6e38babdbf979fd14ab5",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/d9360f5f48bdb9ddc4cb6e38babdbf979fd14ab5/data/warn-scraper/exports/ks.csv",
+   "export_commit": "b285e25ed42c31dcfef155535f81c66a34a6770b",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/b285e25ed42c31dcfef155535f81c66a34a6770b/data/warn-scraper/exports/ks.csv",
    "used": "current",
    "rows": 2129,
    "rescued": 0
@@ -148,8 +148,8 @@
    "rescued": 2
   },
   "ME": {
-   "export_commit": "3415ca28f8af722baec159d07028998c1b456a5a",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/3415ca28f8af722baec159d07028998c1b456a5a/data/warn-scraper/exports/me.csv",
+   "export_commit": "a92e0e99d165b41a36e0e074fabc9a46f86b8c13",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/a92e0e99d165b41a36e0e074fabc9a46f86b8c13/data/warn-scraper/exports/me.csv",
    "used": "current",
    "rows": 416,
    "rescued": 0
@@ -169,8 +169,8 @@
    "rescued": 0
   },
   "MS": {
-   "export_commit": "a4c3ce4e0b1cf6e262271ee556c76db7b9449d6a",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/a4c3ce4e0b1cf6e262271ee556c76db7b9449d6a/data/warn-scraper/exports/ms.csv",
+   "export_commit": "b3d4f60a19c2b6c82b9049001d64ad7c67eac420",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/b3d4f60a19c2b6c82b9049001d64ad7c67eac420/data/warn-scraper/exports/ms.csv",
    "used": "current",
    "rows": 150,
    "rescued": 0
@@ -190,8 +190,8 @@
    "rescued": 0
   },
   "NE": {
-   "export_commit": "15ced6e313d264b61e67bfc2c187c76b51af3ebd",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/15ced6e313d264b61e67bfc2c187c76b51af3ebd/data/warn-scraper/exports/ne.csv",
+   "export_commit": "5076ab87f31a4ff97f7ca4dc725d5e152fd4345f",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/5076ab87f31a4ff97f7ca4dc725d5e152fd4345f/data/warn-scraper/exports/ne.csv",
    "used": "current",
    "rows": 995,
    "rescued": 0
@@ -204,8 +204,8 @@
    "rescued": 8
   },
   "NM": {
-   "export_commit": "a1cd4053a565d0ef9927890ae06ffeaaf18fdfb0",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/a1cd4053a565d0ef9927890ae06ffeaaf18fdfb0/data/warn-scraper/exports/nm.csv",
+   "export_commit": "354c7958681446122202b0ac4ee9534248386af0",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/354c7958681446122202b0ac4ee9534248386af0/data/warn-scraper/exports/nm.csv",
    "used": "current",
    "rows": 0,
    "rescued": 0
@@ -232,8 +232,8 @@
    "rescued": 0
   },
   "OR": {
-   "export_commit": "915d06ad4b67e883a47cbc90e9b159a0d2757f97",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/915d06ad4b67e883a47cbc90e9b159a0d2757f97/data/warn-scraper/exports/or.csv",
+   "export_commit": "23014d5003bf4b03f2677f1f756c53762dff44c3",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/23014d5003bf4b03f2677f1f756c53762dff44c3/data/warn-scraper/exports/or.csv",
    "used": "current",
    "rows": 1389,
    "rescued": 0
@@ -246,15 +246,15 @@
    "rescued": 5
   },
   "RI": {
-   "export_commit": "54a749c384961ecb9d278f06a43b4af2e38cb524",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/54a749c384961ecb9d278f06a43b4af2e38cb524/data/warn-scraper/exports/ri.csv",
+   "export_commit": "db8aebc45ae334be09857362ef11b9e07401c545",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/db8aebc45ae334be09857362ef11b9e07401c545/data/warn-scraper/exports/ri.csv",
    "used": "current",
    "rows": 128,
    "rescued": 2
   },
   "SC": {
-   "export_commit": "5516073d525dedc4b6cd1e556adea5276af7310e",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/5516073d525dedc4b6cd1e556adea5276af7310e/data/warn-scraper/exports/sc.csv",
+   "export_commit": "605d90e5536050c0b7df62a7e688ac50bc8f336e",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/605d90e5536050c0b7df62a7e688ac50bc8f336e/data/warn-scraper/exports/sc.csv",
    "used": "current",
    "rows": 614,
    "rescued": 1
@@ -288,29 +288,29 @@
    "rescued": 0
   },
   "VA": {
-   "export_commit": "cad4bb80a25efab96d5c8edff8877fdd99530df9",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/cad4bb80a25efab96d5c8edff8877fdd99530df9/data/warn-scraper/exports/va.csv",
+   "export_commit": "78bd673fc90f87560109f2827348d13ab20c2b6c",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/78bd673fc90f87560109f2827348d13ab20c2b6c/data/warn-scraper/exports/va.csv",
    "used": "current",
    "rows": 1145,
    "rescued": 0
   },
   "VT": {
-   "export_commit": "2f624283fa40c6f707db3a0e37c3dc64f8262525",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/2f624283fa40c6f707db3a0e37c3dc64f8262525/data/warn-scraper/exports/vt.csv",
+   "export_commit": "dac5f2bb59a847ea59de9c007b08840e85f8ac3e",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/dac5f2bb59a847ea59de9c007b08840e85f8ac3e/data/warn-scraper/exports/vt.csv",
    "used": "current",
    "rows": 331,
    "rescued": 0
   },
   "WA": {
-   "export_commit": "84e428dafd98f5296de445eaec79166eaa1383da",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/84e428dafd98f5296de445eaec79166eaa1383da/data/warn-scraper/exports/wa.csv",
+   "export_commit": "3d4aa22acc4767e3d2e17b0aad615add9cd13978",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/3d4aa22acc4767e3d2e17b0aad615add9cd13978/data/warn-scraper/exports/wa.csv",
    "used": "current",
    "rows": 1563,
    "rescued": 0
   },
   "WI": {
-   "export_commit": "06c1c2bb5cb9a1306fe2b799f6cfee5b1afb4510",
-   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/06c1c2bb5cb9a1306fe2b799f6cfee5b1afb4510/data/warn-scraper/exports/wi.csv",
+   "export_commit": "39ee4535c10b8c49772bf1cda747f98316c51934",
+   "export_url": "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/39ee4535c10b8c49772bf1cda747f98316c51934/data/warn-scraper/exports/wi.csv",
    "used": "current",
    "rows": 1295,
    "rescued": 22,
