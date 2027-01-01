@@ -1,4 +1,11 @@
 hash_id,first_inserted_date,notice_date,effective_date,postal_code,company,location,jobs,is_closure,is_temporary,is_superseded,is_amendment,likely_ancestor,estimated_amendments,last_updated_date
+548fb3e7ef64f97c7dfe3392c68176f99058fcf6c56893805d40eb26,2027-01-01 00:54:55.627837+00:00,2026-12-30,2027-03-01,MD,"Nexion Health Managment, Inc.","6937 Warfield Avenue Sykesville, MD 21784",163,,,False,False,,0,2027-01-01 00:54:55.627837+00:00
+cfc3a3f49438e872a6ae5c025e2a4ef02b6474ea58fafd08605bfc38,2027-01-01 00:54:55.627837+00:00,2026-11-30,2026-12-31,NY,Empire Merchants North LLC,Greene,246,True,False,False,False,,0,2027-01-01 00:54:55.627837+00:00
+084f50fef43c609dfc677d07c2433fa71db6296f5aa39b1076bae285,2027-01-01 00:54:55.627837+00:00,2026-11-30,2026-12-31,NY,Empire Merchants North LLC,Wayne,109,True,False,False,False,,0,2027-01-01 00:54:55.627837+00:00
+25e4d8c72dbbd65e73f9a6af7551397762884fc405b0071d207c6ac9,2027-01-01 00:54:55.627837+00:00,2026-11-30,2026-12-31,NY,Empire Merchants North LLC,Erie,65,True,False,False,False,,0,2027-01-01 00:54:55.627837+00:00
+0ce7895b13cd06d797add8556f73d5723a7b373c9dd980e2970a93b0,2027-01-01 00:54:55.627837+00:00,2026-11-30,2026-12-31,NY,Empire Merchants North LLC,Onondaga,63,True,False,False,False,,0,2027-01-01 00:54:55.627837+00:00
+d0982fcc15f48220e8642393c329d3c42f20c606980661d20b5aec15,2027-01-01 00:54:55.627837+00:00,2026-11-20,2026-11-20,NY,Hudson Valley Chicken LLC,Sullivan,1,False,False,False,False,,0,2027-01-01 00:54:55.627837+00:00
+69457b8546037cd393ddedfd875a37d33d11c793880cfb28e4db241a,2027-01-01 00:54:55.627837+00:00,2026-11-20,2026-11-20,NY,HVFG LLC,Sullivan,32,False,False,False,False,,0,2027-01-01 00:54:55.627837+00:00
 2a36f899273ae75a40b7c36ee3c3df43fc4c5f2ed89432028a7deddb,2026-12-31 21:01:12.338605+00:00,2027-01-05,,SC,EnergySolutions Nuclear Services,York,40,,,False,False,,0,2026-12-31 21:01:12.338605+00:00
 746ebd2b0cc18e0548a69b41c7b4e4c324f97fd698488c3aa2f6b6e7,2026-12-31 21:01:12.338605+00:00,2027-01-05,,SC,EnergySolutions Nuclear Services,Darlington,14,,,False,False,,0,2026-12-31 21:01:12.338605+00:00
 879fd56d761a2023ee42eae5d49bb8b12c07faf86d98e73e117854c5,2026-12-31 21:01:12.338605+00:00,2027-01-05,,SC,EnergySolutions Nuclear Services,Oconee,75,,,False,False,,0,2026-12-31 21:01:12.338605+00:00
