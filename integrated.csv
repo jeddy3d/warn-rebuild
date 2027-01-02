@@ -1,4 +1,5 @@
 hash_id,first_inserted_date,notice_date,effective_date,postal_code,company,location,jobs,is_closure,is_temporary,is_superseded,is_amendment,likely_ancestor,estimated_amendments,last_updated_date
+843c1f10d1627459d1903685efa3bb324e618611734c0af50b6ef313,2027-01-02 00:55:20.092363+00:00,2026-12-28,2027-02-28,TX,Saddle Creek Corp.,Fort Worth,309,,,False,False,,0,2027-01-02 00:55:20.092363+00:00
 66e4c9fdf7fb138f46acefaf8eebf15f8aca8bb73b1f81be26b5da6e,2027-01-01 21:26:34.095445+00:00,2026-12-30,2027-03-01,CO,TIAA-Update,"Denver, RA (Broomfield)",14,,,False,False,,0,2027-01-01 21:26:34.095445+00:00
 9b26c11773bd98a70f630b00a2143089b454a9a2c4106c9c1fe25012,2026-11-10 19:58:40.398239+00:00,2026-10-30,2027-01-01,VA,Haynes Furniture Company Inc.,Virginia Beach VA,83,True,,False,True,f44844919427af08328a494a96961f67fab5db6f44cbfb0f43df9ca7,19,2027-01-01 21:26:34.095445+00:00
 f33eb290274865223a2db7364515d8e991d7752a839edaf34ee5984b,2026-07-03 20:10:43.705998+00:00,2026-06-29,,DE,Conduent,Florham Park,,,,False,True,081963141acbbc6b0d431daa5e99ebd0f4783451ce6370828930a32a,1,2027-01-01 21:26:34.095445+00:00
